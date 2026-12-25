@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.benthepythondev00/redfin-rental-scraper",
+  "title": "Redfin Rental Scraper + Rent Change Monitor",
+  "description": "Scrape US Redfin rentals (apartments, houses, condos, townhomes) with rent, bed, bath, and pet filters, floor plans, amenities, a 0-100 value score, and a stateful rent-change monitor.",
+  "repository": {
+    "url": "https://github.com/benthepythondev00/apify-redfin-rental-scraper-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://apify.com/benthepythondev/redfin-rental-scraper",
+  "version": "1.1.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?actors=benthepythondev/redfin-rental-scraper",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Apify API token, for example 'Bearer <apify-api-token>'",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

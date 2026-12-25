@@ -1,0 +1,35 @@
+{
+  "name": "apify-redfin-rental-scraper-mcp",
+  "version": "1.1.0",
+  "description": "Zero-dependency MIT-licensed Node.js and Python MCP stdio wrapper for Redfin Rental Scraper + Rent Change Monitor on Apify.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "apify-redfin-rental-scraper-mcp": "./src/server.mjs"
+  },
+  "scripts": {
+    "start": "node src/server.mjs",
+    "test": "node --test tests/test_wrapper.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "redfin",
+    "redfin-scraper",
+    "rentals",
+    "rent-monitor",
+    "real-estate",
+    "apify",
+    "claude",
+    "cursor"
+  ],
+  "author": "benthepythondev00",
+  "homepage": "https://apify.com/benthepythondev/redfin-rental-scraper",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/benthepythondev00/apify-redfin-rental-scraper-mcp.git"
+  }
+}

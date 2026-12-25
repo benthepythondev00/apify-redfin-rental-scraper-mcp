@@ -1,0 +1,6 @@
+[mcp_servers.apify-redfin-rental-scraper]
+command = "node"
+args = ["/ABSOLUTE/PATH/TO/apify-redfin-rental-scraper-mcp/src/server.mjs"]
+
+[mcp_servers.apify-redfin-rental-scraper.env]
+APIFY_TOKEN = "YOUR_APIFY_TOKEN"

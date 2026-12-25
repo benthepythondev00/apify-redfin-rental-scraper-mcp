@@ -1,0 +1,25 @@
+# Redfin Rental Scraper + Rent Change Monitor MCP Wrapper Kit for Apify
+
+> Zero-dependency MIT-licensed Node.js and Python MCP stdio server and hosted MCP setup kit for benthepythondev/redfin-rental-scraper on Apify.
+
+## Canonical URLs
+- Apify Actor: https://apify.com/benthepythondev/redfin-rental-scraper
+- Hosted Apify MCP (Streamable HTTP): https://mcp.apify.com/?actors=benthepythondev/redfin-rental-scraper
+- Synchronous REST Endpoint: https://api.apify.com/v2/acts/benthepythondev~redfin-rental-scraper/run-sync-get-dataset-items?clean=true&format=json
+- GitHub Repository: https://github.com/benthepythondev00/apify-redfin-rental-scraper-mcp
+- Companion n8n & Make Templates: https://github.com/benthepythondev00/apify-redfin-rental-scraper-n8n-make-templates
+- Official MCP Registry ID: io.github.benthepythondev00/redfin-rental-scraper
+
+## MCP Tools (Read-Only)
+- `search_redfin_rentals`: Search US Redfin apartments, houses, condos, or townhomes with location, price, beds, baths, and pets filters; returns 40 structured fields including floor plans, amenities, photos, phone, and 0-100 value_score.
+- `monitor_redfin_rent_changes`: Stateful monitor mode (`onlyChanges: true`, `monitorId`, `firstRunMode: emitAll|seedOnly`, `resetState`) returning only `new`, `price_changed`, or `details_changed` rows with previous rent and change deltas.
+- `get_redfin_listing_details`: Scrape up to 50 direct Redfin rental URLs in `urls` mode.
+- `summarize_redfin_rental_market`: Aggregate min/median/max rent, average value_score, phone share, total available units, ZIP breakdown, newest last_updated timestamp, and top 5 value-scored listings.
+
+## Key Facts (Verified 2026-12-25)
+- Actor ID: fmfDQKdSl8uCYrrhG (build 1.0.39, 535 total runs, 9/9 succeeded in last 30 days)
+- Live Sample Run: nkFYmEcPeYjiSBXyn (dataset 4XiJP2EJCHDyrSt79, 3 San Francisco rentals, 40 fields per row)
+- Pricing: Pay per saved rental row: $0.005 Free ($5.00/1k), $0.0045 Bronze ($4.50/1k), $0.00425 Silver ($4.25/1k), $0.004 Gold/Platinum/Diamond ($4.00/1k), plus $0.00005 run-start event ($0.00004 Gold+).
+- Monitor Mode: Unchanged listings are not returned or billed; remembers up to 5,000 listings seen in the last 90 days per monitorId.
+- License: MIT
+- Author: benthepythondev00 (https://github.com/benthepythondev00)

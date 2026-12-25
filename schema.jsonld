@@ -1,0 +1,64 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "Redfin Rental Scraper + Rent Change Monitor MCP Wrapper Kit for Apify",
+      "description": "MIT-licensed zero-dependency Node.js and Python MCP stdio server for Redfin Rental Scraper + Rent Change Monitor on Apify.",
+      "codeRepository": "https://github.com/benthepythondev00/apify-redfin-rental-scraper-mcp",
+      "license": "https://opensource.org/licenses/MIT",
+      "programmingLanguage": [
+        "JavaScript",
+        "Python"
+      ],
+      "runtimePlatform": [
+        "Node.js >= 18",
+        "Python >= 3.10"
+      ],
+      "datePublished": "2026-12-25",
+      "dateModified": "2026-12-25",
+      "author": {
+        "@type": "Person",
+        "name": "benthepythondev00",
+        "url": "https://github.com/benthepythondev00"
+      },
+      "about": {
+        "@type": "SoftwareApplication",
+        "name": "Redfin Rental Scraper + Rent Change Monitor",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Cloud",
+        "url": "https://apify.com/benthepythondev/redfin-rental-scraper",
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Apify Free Plan (Pay per Event)",
+            "price": "0.005",
+            "priceCurrency": "USD",
+            "description": "$0.005 per saved rental ($5.00 per 1,000 results) plus $0.00005 per run start on Apify Free plan."
+          },
+          {
+            "@type": "Offer",
+            "name": "Apify Bronze Plan (Pay per Event)",
+            "price": "0.0045",
+            "priceCurrency": "USD",
+            "description": "$0.0045 per saved rental ($4.50 per 1,000 results) plus $0.000045 per run start on Apify Bronze plan."
+          },
+          {
+            "@type": "Offer",
+            "name": "Apify Silver Plan (Pay per Event)",
+            "price": "0.00425",
+            "priceCurrency": "USD",
+            "description": "$0.00425 per saved rental ($4.25 per 1,000 results) plus $0.0000425 per run start on Apify Silver plan."
+          },
+          {
+            "@type": "Offer",
+            "name": "Apify Gold, Platinum, and Diamond Plans (Pay per Event)",
+            "price": "0.004",
+            "priceCurrency": "USD",
+            "description": "$0.004 per saved rental ($4.00 per 1,000 results) plus $0.00004 per run start on Apify Gold and above plans."
+          }
+        ]
+      }
+    }
+  ]
+}
